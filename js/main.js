@@ -485,8 +485,17 @@ const player = createBufferPlayer(audio, {
 });
 
 function prepareAudioSource() {
-  audioStatus = 'web audio idle';
+  audioStatus = 'web audio preloading';
   updatePlaybackPanel(lastTimelineItem, lastCaption);
+  player.load()
+    .then(() => {
+      updatePlaybackPanel(lastTimelineItem, lastCaption);
+    })
+    .catch((error) => {
+      console.warn('[audio preload skipped]', error);
+      if (audioStatus !== 'failed') audioStatus = 'web audio idle';
+      updatePlaybackPanel(lastTimelineItem, lastCaption);
+    });
   return Promise.resolve(audioStatus);
 }
 

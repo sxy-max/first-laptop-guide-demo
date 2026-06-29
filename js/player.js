@@ -35,7 +35,7 @@ export function createAudioPlayer(audioEl, options = {}) {
       options.onStatus?.(status);
     },
 
-    async ensureContext() {
+    async ensureContext({ resume = true } = {}) {
       const AudioContextCtor = window.AudioContext || window.webkitAudioContext;
       if (!AudioContextCtor) throw new Error('当前浏览器不支持 Web Audio AudioContext');
       if (!this.ctx) {
@@ -45,13 +45,13 @@ export function createAudioPlayer(audioEl, options = {}) {
         this.gainNode.connect(this.ctx.destination);
       }
       this.gainNode.gain.value = volumeMultiplier;
-      if (this.ctx.state === 'suspended') await this.ctx.resume();
+      if (resume && this.ctx.state === 'suspended') await this.ctx.resume();
       return this.ctx;
     },
 
     async loadWebAudioBuffer() {
       this.setStatus('web audio loading');
-      const ctx = await this.ensureContext();
+      const ctx = await this.ensureContext({ resume: false });
       const errors = [];
 
       for (const item of audioSources) {
