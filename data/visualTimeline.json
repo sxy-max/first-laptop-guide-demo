@@ -1,0 +1,426 @@
+[
+  {
+    "time": 2.199,
+    "sceneId": "opening",
+    "step": 1,
+    "label": "开场问候：把观众拉进来"
+  },
+  {
+    "time": 4.76,
+    "sceneId": "opening",
+    "step": 2,
+    "label": "出分之后：志愿和专业先占据注意力"
+  },
+  {
+    "time": 12.29,
+    "sceneId": "opening",
+    "step": 3,
+    "label": "从严肃选择切到新设备期待"
+  },
+  {
+    "time": 25.34,
+    "sceneId": "opening",
+    "step": 4,
+    "label": "反对一上来就生产力说教"
+  },
+  {
+    "time": 40.37,
+    "sceneId": "opening",
+    "step": 5,
+    "label": "承认真实欲望：先娱乐、先好奇"
+  },
+  {
+    "time": 51.33,
+    "sceneId": "opening",
+    "step": 6,
+    "label": "本期目标：电脑干净、顺手、不踩坑"
+  },
+  {
+    "time": 60.55,
+    "sceneId": "selection",
+    "step": 1,
+    "label": "正式第一点：选购"
+  },
+  {
+    "time": 64.93,
+    "sceneId": "selection",
+    "step": 2,
+    "label": "核心观点：不必太贵，合适就好"
+  },
+  {
+    "time": 67.34,
+    "sceneId": "selection",
+    "step": 8,
+    "label": "案例卡：手机和电脑预算分配",
+    "caseVisible": true,
+    "caseId": "phone-computer-budget"
+  },
+  {
+    "time": 93.04,
+    "sceneId": "selection",
+    "step": 3,
+    "label": "参数只是参考，不要陷在数字塔里",
+    "caseVisible": false
+  },
+  {
+    "time": 99.59,
+    "sceneId": "selection",
+    "step": 5,
+    "label": "一线品牌与售后优先"
+  },
+  {
+    "time": 118.72,
+    "sceneId": "selection_traps",
+    "step": 1,
+    "label": "选购子段：参数陷阱"
+  },
+  {
+    "time": 124.98,
+    "sceneId": "selection_traps",
+    "step": 8,
+    "label": "案例卡：低价高配神机",
+    "caseVisible": true,
+    "caseId": "low-price-high-spec"
+  },
+  {
+    "time": 147.62,
+    "sceneId": "selection_traps",
+    "step": 6,
+    "label": "扫描风险：资料缺失、配置背面问题"
+  },
+  {
+    "time": 160.85,
+    "sceneId": "selection_traps",
+    "step": 8,
+    "label": "案例卡保持：低频内存/魔改显卡/体验卡顿",
+    "caseVisible": true,
+    "caseId": "low-price-high-spec"
+  },
+  {
+    "time": 179.99,
+    "sceneId": "selection_traps",
+    "step": 10,
+    "label": "案例卡：品牌文字游戏",
+    "caseVisible": true,
+    "caseId": "brand-word-game"
+  },
+  {
+    "time": 214.11,
+    "sceneId": "selection_traps",
+    "step": 10,
+    "label": "案例卡保持：某某精选不是官方精选",
+    "caseVisible": true,
+    "caseId": "brand-word-game"
+  },
+  {
+    "time": 230.21,
+    "sceneId": "selection_traps",
+    "step": 7,
+    "label": "选购结论：认准真正一线大牌",
+    "caseVisible": false
+  },
+  {
+    "time": 236.39,
+    "sceneId": "inspection",
+    "step": 1,
+    "label": "正式第二点：验机和系统激活"
+  },
+  {
+    "time": 244.07,
+    "sceneId": "inspection",
+    "step": 2,
+    "label": "验机不是复杂跑分"
+  },
+  {
+    "time": 254.55,
+    "sceneId": "inspection",
+    "step": 4,
+    "label": "检查外观：划痕、磕碰、接缝"
+  },
+  {
+    "time": 262.34,
+    "sceneId": "inspection",
+    "step": 8,
+    "label": "案例卡：纯白背景查屏幕",
+    "caseVisible": true,
+    "caseId": "white-screen-check"
+  },
+  {
+    "time": 278.49,
+    "sceneId": "inspection",
+    "step": 5,
+    "label": "继续功能检查：键盘、声音、蓝牙、Wi‑Fi",
+    "caseVisible": false
+  },
+  {
+    "time": 303.61,
+    "sceneId": "inspection",
+    "step": 8,
+    "label": "案例卡保持：屏幕观感很主观",
+    "caseVisible": true,
+    "caseId": "white-screen-check"
+  },
+  {
+    "time": 325.41,
+    "sceneId": "inspection",
+    "step": 6,
+    "label": "联网激活的退换风险",
+    "caseVisible": false
+  },
+  {
+    "time": 359.32,
+    "sceneId": "inspection",
+    "step": 10,
+    "label": "案例卡：跳过联网",
+    "caseVisible": true,
+    "caseId": "bypass-network"
+  },
+  {
+    "time": 385.38,
+    "sceneId": "inspection",
+    "step": 10,
+    "label": "案例卡保持：重启后选择无 Internet",
+    "caseVisible": true,
+    "caseId": "bypass-network"
+  },
+  {
+    "time": 402.37,
+    "sceneId": "inspection",
+    "step": 7,
+    "label": "验机收束：保留退换权利",
+    "caseVisible": false
+  },
+  {
+    "time": 410.79,
+    "sceneId": "system",
+    "step": 1,
+    "label": "正式第三点：系统设置与清理"
+  },
+  {
+    "time": 417.86,
+    "sceneId": "system",
+    "step": 8,
+    "label": "案例卡：默认推荐和小组件",
+    "caseVisible": true,
+    "caseId": "default-widgets"
+  },
+  {
+    "time": 450.57,
+    "sceneId": "system",
+    "step": 5,
+    "label": "桌面和个性化整理",
+    "caseVisible": false
+  },
+  {
+    "time": 468.57,
+    "sceneId": "system",
+    "step": 10,
+    "label": "案例卡：Windows 自动更新",
+    "caseVisible": true,
+    "caseId": "windows-update"
+  },
+  {
+    "time": 496.5,
+    "sceneId": "system",
+    "step": 10,
+    "label": "案例卡保持：可以暂停更新但不要乱禁用",
+    "caseVisible": true,
+    "caseId": "windows-update"
+  },
+  {
+    "time": 512.61,
+    "sceneId": "system",
+    "step": 6,
+    "label": "高级优化要谨慎",
+    "caseVisible": false
+  },
+  {
+    "time": 550.33,
+    "sceneId": "system",
+    "step": 12,
+    "label": "案例卡：Microsoft Store 转圈",
+    "caseVisible": true,
+    "caseId": "microsoft-store-loop"
+  },
+  {
+    "time": 569.31,
+    "sceneId": "system",
+    "step": 12,
+    "label": "案例卡保持：检查更新服务",
+    "caseVisible": true,
+    "caseId": "microsoft-store-loop"
+  },
+  {
+    "time": 583.22,
+    "sceneId": "browser",
+    "step": 1,
+    "label": "正式第四点：个性化和浏览器"
+  },
+  {
+    "time": 587.1,
+    "sceneId": "browser",
+    "step": 2,
+    "label": "新电脑通常自带正版系统和 Office"
+  },
+  {
+    "time": 628.4,
+    "sceneId": "browser",
+    "step": 10,
+    "label": "案例卡：Wallpaper Engine 动态壁纸",
+    "caseVisible": true,
+    "caseId": "wallpaper-engine"
+  },
+  {
+    "time": 656.87,
+    "sceneId": "browser",
+    "step": 10,
+    "label": "案例卡保持：轻薄本优先静态壁纸",
+    "caseVisible": true,
+    "caseId": "wallpaper-engine"
+  },
+  {
+    "time": 672.12,
+    "sceneId": "browser",
+    "step": 3,
+    "label": "浏览器选择：Edge/Chrome",
+    "caseVisible": false
+  },
+  {
+    "time": 696.71,
+    "sceneId": "browser",
+    "step": 8,
+    "label": "案例卡：Chrome 搜索卡死",
+    "caseVisible": true,
+    "caseId": "chrome-search-stuck"
+  },
+  {
+    "time": 713.39,
+    "sceneId": "browser",
+    "step": 6,
+    "label": "扩展插件能力",
+    "caseVisible": false
+  },
+  {
+    "time": 730.39,
+    "sceneId": "browser",
+    "step": 9,
+    "label": "案例卡：iTab 首页整理",
+    "caseVisible": true,
+    "caseId": "itab-homepage"
+  },
+  {
+    "time": 764,
+    "sceneId": "browser",
+    "step": 7,
+    "label": "浏览器收束：入口个性化",
+    "caseVisible": false
+  },
+  {
+    "time": 773.32,
+    "sceneId": "download_storage",
+    "step": 1,
+    "label": "正式第五点：软件下载和分区"
+  },
+  {
+    "time": 784.71,
+    "sceneId": "download_storage",
+    "step": 10,
+    "label": "案例卡：广告链接排第一",
+    "caseVisible": true,
+    "caseId": "ad-link-first"
+  },
+  {
+    "time": 799.16,
+    "sceneId": "download_storage",
+    "step": 8,
+    "label": "案例卡：高速下载 / 安全下载",
+    "caseVisible": true,
+    "caseId": "fast-download"
+  },
+  {
+    "time": 811.36,
+    "sceneId": "download_storage",
+    "step": 6,
+    "label": "官网/微软商店作为安全通道",
+    "caseVisible": false
+  },
+  {
+    "time": 834.73,
+    "sceneId": "download_storage",
+    "step": 7,
+    "label": "分区与安装路径"
+  },
+  {
+    "time": 855.62,
+    "sceneId": "download_storage",
+    "step": 12,
+    "label": "案例卡：微信 QQ 占满 C 盘",
+    "caseVisible": true,
+    "caseId": "chat-cache-c-drive"
+  },
+  {
+    "time": 878,
+    "sceneId": "download_storage",
+    "step": 14,
+    "label": "案例卡：PR/PS/AE 不要提前装",
+    "caseVisible": true,
+    "caseId": "heavy-apps-later"
+  },
+  {
+    "time": 898.28,
+    "sceneId": "ai_curiosity",
+    "step": 1,
+    "label": "正式第六点：AI 助手"
+  },
+  {
+    "time": 920.8,
+    "sceneId": "ai_curiosity",
+    "step": 8,
+    "label": "案例卡：AI 可以解释/接管一些任务",
+    "caseVisible": true,
+    "caseId": "ai-error-explainer"
+  },
+  {
+    "time": 941.92,
+    "sceneId": "ai_curiosity",
+    "step": 4,
+    "label": "现阶段没必要死磕 AI",
+    "caseVisible": false
+  },
+  {
+    "time": 960.36,
+    "sceneId": "ai_curiosity",
+    "step": 5,
+    "label": "电脑技术不是背菜单"
+  },
+  {
+    "time": 972.36,
+    "sceneId": "ai_curiosity",
+    "step": 6,
+    "label": "跟随好奇心和真实欲望"
+  },
+  {
+    "time": 983.18,
+    "sceneId": "ai_curiosity",
+    "step": 7,
+    "label": "游戏/Steam/报错/运行库"
+  },
+  {
+    "time": 1024.64,
+    "sceneId": "ai_curiosity",
+    "step": 7,
+    "label": "看剧/搜索/插件/广告屏蔽"
+  },
+  {
+    "time": 1036.76,
+    "sceneId": "ai_curiosity",
+    "step": 7,
+    "label": "结尾：第一台电脑是复杂工具"
+  },
+  {
+    "time": 1053.99,
+    "sceneId": "ai_curiosity",
+    "step": 7,
+    "label": "结束语"
+  }
+]

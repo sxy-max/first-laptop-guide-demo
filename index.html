@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="./css/style.css" />
+<title>准大学生第一台电脑落地指南 · 多场景动态演示原型</title>
+</head>
+<body>
+<main class="stage" id="stage" data-scene="0" data-step="0"><div class="orb"></div><div class="orbit"></div></main>
+<audio id="voiceAudio" preload="none"></audio>
+<script>
+if (location.protocol === 'file:') {
+  const warning = document.createElement('div');
+  warning.className = 'timeline-error';
+  warning.textContent = '请通过本地服务器打开，不要直接双击 HTML。';
+  warning.hidden = false;
+  document.body.appendChild(warning);
+}
+</script>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
